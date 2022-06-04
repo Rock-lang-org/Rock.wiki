@@ -34,3 +34,7 @@ rustup install nightly
 This will add the option to use the nightly build of Rust for this and any other projects.
 Note you don't have to switch to the nightly to be the active toolchain but can use it specific projects, see below.
 
+```sh
+cargo +nightly install --git https://github.com/Champii/Rock --locked
+rock -V
+```
